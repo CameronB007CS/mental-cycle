@@ -1,0 +1,9 @@
+# Ren'Py build output
+/game/cache/
+/game/saves/
+*.rpyc
+*.rpymc
+/tmp/
+*.log
+__pycache__/
+*.py[cod]
