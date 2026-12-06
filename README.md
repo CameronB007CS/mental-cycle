@@ -5,6 +5,8 @@ A point-and-click visual novel built in Ren'Py exploring the mental and physical
 ## Team
 - Cameron Brotherton — Programming, Scripting, Story Development
 - Cathy Pham — Character Design, Animation, 2D Assets
+- Tai Styles — Animation
+- Max Miller-Wells — Creative Industries
 
 ## Tech Stack
 - Ren'Py (Game Engine)
